@@ -1,53 +1,25 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/celestia-island/celestia-island.github.io/main/res/logos/ratatui-markdown.webp" alt="ratatui-markdown logo" width="200" />
-</div>
+<p align="center"><img src="https://raw.githubusercontent.com/celestia-island/celestia-island.github.io/main/res/logos/ratatui-markdown.webp" alt="ratatui-markdown" width="200" /></p>
 
-<div align="center"><h1>ratatui-markdown</h1></div>
-<div align="center">
-  <strong>Markdown rendering, Mermaid diagrams, syntax highlighting, collapsible trees, and rich scroll widgets for ratatui</strong>
-</div>
+<h1 align="center">ratatui-markdown</h1>
 
-<br />
+<p align="center"><strong>Markdown rendering, Mermaid diagrams, syntax highlighting, collapsible trees, and rich scroll widgets for ratatui</strong></p>
 
 <div align="center">
-  <a href="https://github.com/celestia-island/ratatui-markdown/actions/workflows/ci.yml">
-    <img src="https://img.shields.io/github/actions/workflow/status/celestia-island/ratatui-markdown/ci.yml?branch=dev" alt="CI" />
-  </a>
-  <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/license-SySL%201.0-blue" alt="License: SySL" />
-  </a>
-  <a href="https://crates.io/crates/ratatui-markdown">
-    <img src="https://img.shields.io/crates/v/ratatui-markdown.svg" alt="Crates.io" />
-  </a>
+
+[![License: SySL-1.0](https://img.shields.io/badge/license-SySL%201.0-blue)](./LICENSE)
+[![Checks](https://img.shields.io/github/actions/workflow/status/celestia-island/ratatui-markdown/ci.yml)](https://github.com/celestia-island/ratatui-markdown/actions/workflows/ci.yml)
+[![crates.io](https://img.shields.io/crates/v/ratatui-markdown.svg)](https://crates.io/crates/ratatui-markdown)
+[![docs.rs](https://docs.rs/ratatui-markdown/badge.svg)](https://docs.rs/ratatui-markdown)
+
 </div>
 
 <div align="center">
-  <h3>
-    <a href="#quick-start">Quick Start</a>
-    <span> | </span>
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/en/index.md">Documentation</a>
-    <span> | </span>
-    <a href="https://docs.rs/ratatui-markdown">API Reference</a>
-  </h3>
+
+**English** · [简体中文](docs/guides/zhs/index.md) · [繁體中文](docs/guides/zht/index.md) · [日本語](docs/guides/ja/index.md) · [한국어](docs/guides/ko/index.md) · [Français](docs/guides/fr/index.md) · [Español](docs/guides/es/index.md) · [Русский](docs/guides/ru/index.md) · [العربية](docs/guides/ar/index.md)
+
 </div>
 
-<div align="center">
-  <p>
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/README.md">English</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/zhs/index.md">简体中文</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/zht/index.md">繁體中文</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/ja/index.md">日本語</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/ko/index.md">한국어</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/fr/index.md">Français</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/es/index.md">Español</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/ru/index.md">Русский</a> |
-    <a href="https://github.com/celestia-island/ratatui-markdown/blob/master/docs/guides/ar/index.md">العربية</a>
-  </p>
-</div>
-
-<br/>
-
-> A Rust library providing markdown rendering, Mermaid diagrams, syntax highlighting, collapsible JSON/TOML tree views, and a rich hybrid scroll system — all built on top of [ratatui](https://github.com/ratatui/ratatui).
+A Rust library providing markdown rendering, Mermaid diagrams, syntax highlighting, collapsible JSON/TOML tree views, and a rich hybrid scroll system — all built on top of [ratatui](https://github.com/ratatui/ratatui).
 
 ## Features
 
@@ -63,7 +35,7 @@
 - **CJK-aware text wrapping** — correct width calculation for CJK characters via `unicode-width`
 - **TOML frontmatter support** — optionally strip `+++`-delimited TOML frontmatter from rendered content
 
-## Quick Start
+## Quick start
 
 ### Prerequisites
 
