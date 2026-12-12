@@ -1,10 +1,10 @@
 name: PR Title Check
 
-# One in-flight run per pull request (ci-ops 8.3.3): a superseded push cancels
-# its predecessor instead of queueing a second title check behind it on the
-# lane the repository resolves.
+# One in-flight run per ref (ci-ops 8.3.3): a superseded dispatch on the same
+# ref cancels its predecessor instead of queueing behind it. The old group's
+# pull_request half was dead from the 2026-11-06 dispatch-only policy on (L183).
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 on:
@@ -14,6 +14,6 @@ on:
   workflow_dispatch:
 jobs:
   pr-title-check:
-    uses: celestia-island/celestia-devtools/.github/workflows/pr-title-check.yml@c45f1881e00cb55d0a2a1fcf57b28734ece119bb
+    uses: celestia-island/celestia-devtools/.github/workflows/pr-title-check.yml@2e48179968f0791900353dead533a7299810faa8
     with:
-      devtools-ref: c45f1881e00cb55d0a2a1fcf57b28734ece119bb
+      devtools-ref: 2e48179968f0791900353dead533a7299810faa8
