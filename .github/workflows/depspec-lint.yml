@@ -1,0 +1,10 @@
+name: Depspec Lint
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  depspec:
+    uses: celestia-island/celestia-devtools/.github/workflows/depspec-lint.yml@@b9a71c4d1251751f6dcc806fb22e26ba7856a9be
