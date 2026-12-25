@@ -8,6 +8,6 @@ on:
   workflow_dispatch:
 jobs:
   cache-policy:
-    uses: celestia-island/celestia-devtools/.github/workflows/ci-cache.yml@2e48179968f0791900353dead533a7299810faa8
+    uses: celestia-island/celestia-devtools/.github/workflows/ci-cache.yml@d306573024bdd43dd371896b6c8bca5d783b59de
     with:
-      devtools-ref: 2e48179968f0791900353dead533a7299810faa8
+      devtools-ref: d306573024bdd43dd371896b6c8bca5d783b59de
